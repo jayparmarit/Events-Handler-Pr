@@ -8,22 +8,37 @@ A simple React project that demonstrates different event handlers such as click,
 This project demonstrates the following React events:
 
 ✅ onClick
+<br/>
 ✅ onDoubleClick
+<br/>
 ✅ onChange
+<br/>
 ✅ onSubmit
+<br/>
 ✅ onMouseEnter
+<br/>
 ✅ onMouseLeave
+<br/>
 ✅ onKeyUp
+<br/>
 ✅ onKeyDown
+<br/>
 Each event is displayed in a separate card for easy understanding.
 
 🛠️ Tech Stack
+<br/>
 ⚛️ React.js
+<br/>
 🎨 Bootstrap / React-Bootstrap
+<br/>
 ⚡ Vite
+<br/>
 💻 JavaScript (ES6+)
+<br/>
 🌐 HTML5 & CSS3
+<br/>
 📂 Project Structure
+<br/>
 PR_EVENT-HANDLER/
 <br/>
 │
